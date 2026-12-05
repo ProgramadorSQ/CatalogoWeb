@@ -1,0 +1,40 @@
+### Definir una variable base para el puerto (cámbialo si usas otro puerto)
+@baseUrl = http://localhost:8080
+
+### ----------------------------------------------------
+### 1. Listar todas las categorías (GET)
+### ----------------------------------------------------
+GET {{baseUrl}}/api/Categorias
+
+### ----------------------------------------------------
+### 2. Buscar una categoría por ID (GET)
+### ----------------------------------------------------
+GET {{baseUrl}}/api/Categorias/2
+
+
+### ----------------------------------------------------
+### 3. Crear una nueva categoría (POST)
+### ----------------------------------------------------
+POST {{baseUrl}}/api/Categorias
+Content-Type: application/json
+
+{
+  "nombre": "Closet"
+}
+
+### ----------------------------------------------------
+### 4. Actualizar una categoría (PUT / PATCH)
+### ----------------------------------------------------
+PUT {{baseUrl}}/categorias/1
+Content-Type: application/json
+
+{
+  "nombre": "Melamina Wengue"
+}
+
+
+### ----------------------------------------------------
+### 5. Eliminar una categoría por ID (DELETE)
+### ----------------------------------------------------
+# (Basado en el método eliminarContacto / eliminarCategoria de tu captura)
+DELETE {{baseUrl}}/api/Categorias/9
